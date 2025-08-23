@@ -39,12 +39,6 @@ Pequenos lojistas e marcas emergentes enfrentam dificuldade para vender online d
 - Organização clara por categorias
 - Curadoria básica dos produtos cadastrados buscando a melhor experiencia para o cliente 
 
-##  Tecnologias Utilizadas
-
-- **Frontend:** Next.js (React)
-- **Backend:** Python 
-- **Banco de Dados:** PostgreSQL 
-
 ##  Equipe do Projeto
 
 - **Henrique Bassan** – Desenvolvimento / Gerenciamento de Git
