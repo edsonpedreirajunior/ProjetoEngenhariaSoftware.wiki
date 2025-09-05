@@ -12,8 +12,6 @@ Nosso objetivo é oferecer uma solução digital acessível, simples de usar e c
 ## 👥 Stakeholders  
 - **Clientes** → compram produtos de moda e buscam variedade/ofertas.  
 - **Lojistas/Vendedores** → cadastram produtos e gerenciam pedidos.  
-- **Equipe de Desenvolvimento** → Henrique Bassan, Diogo Linna, João Guilherme Rogante, Matheo Campanelli, Edson Pedreira.  
-- **Professor/Orientador** → responsável pela validação acadêmica do projeto.  
 
 ---
 
