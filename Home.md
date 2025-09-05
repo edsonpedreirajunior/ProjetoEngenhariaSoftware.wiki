@@ -1,53 +1,78 @@
+📘 Projeto: BAXEIN WEAR – Marketplace de Moda
+Visão Geral
 
-#  Projeto: BAXEIN WEAR – Marketplace de Moda
+O BAXEIN WEAR é um marketplace de moda que conecta pequenos lojistas e marcas independentes diretamente ao público final.
+Nosso objetivo é oferecer uma solução digital acessível, simples de usar e com foco na experiência do usuário.
 
-##  Visão Geral
+Problema: lojistas emergentes têm dificuldade para vender online devido a custos altos e barreiras técnicas.
+Objetivo: criar uma plataforma intuitiva, escalável e segura para vendas online de roupas, calçados e acessórios.
 
-**BAXEN WEAR** é uma plataforma de marketplace voltada para o comércio de roupas, calçados e acessórios. O projeto será desenvolvido com **Next.js** no frontend e **Python** no backend, visando oferecer uma experiência moderna, rápida e intuitiva para quem deseja comprar ou vender produtos de moda.
+👥 Stakeholders
 
-Nosso foco é conectar lojistas e marcas independentes ao público final, em um ambiente acessível e com boa usabilidade.
+Clientes → compram produtos de moda e buscam variedade/ofertas.
 
-##  Problema que o Produto Busca Resolver
+Lojistas/Vendedores → cadastram produtos e gerenciam pedidos.
 
-Pequenos lojistas e marcas emergentes enfrentam dificuldade para vender online de forma profissional, por limitações técnicas ou custos altos com plataformas existentes.
+Equipe de Desenvolvimento → Henrique Bassan, Diogo Linna, João Guilherme Rogante, Matheo Campanelli, Edson Pedreira.
 
-**BAXEIN WEAR busca resolver isso ao:**
-- Oferecer uma solução digital acessível para vendas;
-- Reunir uma grande variedade de produtos de moda em um único local;
-- Garantir ao usuário final uma navegação fluida e prática.
+Professor/Orientador → responsável pela validação acadêmica do projeto.
 
-##  Usuários Finais
+✅ Requisitos Funcionais (RF)
 
-- **Clientes** interessados em moda, buscando variedade e boas ofertas;
-- **Lojistas e vendedores** que precisam de uma plataforma para divulgar seus produtos de maneira simples e eficaz.
+RF-01: Permitir cadastro/login de usuários (cliente e lojista).
 
-##  Funcionalidades Mínimas 
+RF-02: Permitir que o lojista gerencie produtos.
 
-1. Cadastro e login de usuários
-2. Cadastro de vendedores e produtos
-3. Catálogo com filtros por categorias (ex: camisetas, calçados, acessórios)
-4. Carrinho de compras
-5. Pagamento via checkout simples (Pix)
-6. Perfil de usuário com histórico de compras
-7. Painel básico para gerenciamento de produtos por lojistas
+RF-03: Autenticar usuários (login) e permitir recuperação de senha.
 
-##  Diferenciais da Plataforma
+RF-04: Permitir que o lojista gerencie pedidos.
 
-- Estrutura de **multi-vendedores**
-- Backend escalável com **Python**
-- Pagamento simplificado e rápido (PIX)
-- Organização clara por categorias
-- Curadoria básica dos produtos cadastrados buscando a melhor experiencia para o cliente 
+RF-05: Exibir catálogo de produtos ao cliente.
 
-##  Equipe do Projeto
+RF-06: Disponibilizar filtros de busca no catálogo.
 
-- **Henrique Bassan** – Desenvolvimento / Gerenciamento de Git
-- **Diogo Linna** - Desenvolvimento
-- **João Guilherme Rogante** - Desenvolvimento
-- **Matheo Campanelli de Aquino Esteves** - Desenvolvimento
-- **Edson Pedreira de Oliveira Junior** - Desenvolvimento
+RF-07: Permitir que o cliente gerencie o carrinho de compras.
 
+RF-08: Exibir perfil do usuário com histórico de compras.
 
-##  Link do Repositório
+⚙️ Requisitos Não Funcionais (RNF)
 
-https://github.com/[Bassancodes/ProjetoEngenhariaSoftware](https://github.com/Bassancodes/ProjetoEngenhariaSoftware)
+RNF-01 (Usabilidade): Navegação fluida e intuitiva.
+
+RNF-02 (Desempenho): Resposta em até 2 segundos em 90% das requisições.
+
+RNF-03 (Segurança): Senhas criptografadas + bloqueio após 5 tentativas de login.
+
+RNF-04 (Escalabilidade): Suporte ao crescimento de usuários/produtos.
+
+RNF-05 (Portabilidade): Implantação via Docker.
+
+RNF-06 (Confiabilidade): Disponibilidade mínima de 99,5%.
+
+RNF-07 (Compatibilidade): Suporte a diferentes navegadores e dispositivos.
+
+🔒 Restrições Técnicas (RT)
+
+RT-01: Frontend deve ser desenvolvido em Next.js (React).
+
+RT-02: Backend deve ser em Python (FastAPI).
+
+RT-03: Banco de dados deve ser PostgreSQL.
+
+RT-04: Comunicação via API REST.
+
+RT-05: Arquitetura baseada em microsserviços.
+
+RT-06: Pagamento via PIX simulado.
+
+📏 Regras de Negócio (RB)
+
+RB-01: Cada produto deve estar vinculado a um lojista.
+
+RB-02: O catálogo deve ser organizado por categorias.
+
+RB-03: Produtos devem passar por curadoria antes de publicação.
+
+RB-04: Checkout apenas via PIX simulado.
+
+RB-05: Após 5 tentativas de login falhas, aplicar bloqueio temporário de 30s.
