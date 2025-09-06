@@ -25,7 +25,7 @@ Oferecer uma solução digital de baixo custo e com boa usabilidade para lojista
 ## ⚙️ Requisitos Não Funcionais (RNF)
 - **Usabilidade:** navegação fluida e intuitiva.  
 - **Desempenho:** o sistema deve carregar páginas e processar requisições em até **5 segundos** em 90% das operações.  
-- **Segurança:** proteção de dados e transações, com **timeout de 30s** após 5 tentativas de login.  
+- **Segurança:** proteção de dados e transações, com **timeout de 30s após 5 tentativas de login**.  
 - **Escalabilidade:** capacidade de suportar o crescimento no número de usuários e produtos.  
 
 ---
@@ -46,9 +46,8 @@ A plataforma deve usar a stack definida (Next.js, Python, PostgreSQL) e a comuni
 ---
 
 ## 📌 Regras de Negócio (RB)
-- Estrutura de multi-vendedores.  
-- Cada produto deve ser associado a um vendedor.  
-- Pagamento inicial simplificado via Pix.  
-- O catálogo é organizado por categorias.  
-- Curadoria básica dos produtos para manter a qualidade.  
-- A plataforma aplica um timeout de **30 segundos** após 5 tentativas de login falhas.  
+- **RN1:** A plataforma deve permitir a existência de múltiplos vendedores.  
+- **RN2:** Cada produto deve estar obrigatoriamente associado a um vendedor.  
+- **RN3:** O pagamento deve ser simplificado e rápido, utilizando preferencialmente Pix.  
+- **RN4:** O catálogo deve ser organizado por categorias (ex.: camisetas, calçados, acessórios).  
+- **RN5:** Todos os produtos devem passar por curadoria básica antes da publicação.  
