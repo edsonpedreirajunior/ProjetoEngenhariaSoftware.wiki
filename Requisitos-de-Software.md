@@ -45,7 +45,7 @@ A plataforma deve usar a stack definida (Next.js, Python, PostgreSQL) e a comuni
 
 ---
 
-## 📌 Regras de Negócio (RB)
+## 📌 Regras de Negócio (RN)
 - **RN1:** A plataforma deve permitir a existência de múltiplos vendedores.  
 - **RN2:** Cada produto deve estar obrigatoriamente associado a um vendedor.  
 - **RN3:** O pagamento deve ser simplificado e rápido, utilizando preferencialmente Pix.  
