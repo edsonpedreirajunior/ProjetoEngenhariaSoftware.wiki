@@ -7,3 +7,4 @@
 - **Administrador do Sistema** – gerencia usuários e resolve falhas.  
 - **Equipe de Suporte/TI** – manutenção técnica e correções.  
 - **Gestores do Marketplace** – responsáveis pela estratégia e operação.  
+---
