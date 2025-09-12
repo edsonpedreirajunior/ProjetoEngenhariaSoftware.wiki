@@ -1,11 +1,11 @@
-- **RF-01**: Cadastro de usuários (Cliente e Lojista).  
-- **RF-02**: Login de usuários.  
-- **RF-03**: Recuperação de senha.  
-- **RF-04**: Exibir catálogo de produtos.  
-- **RF-05**: Aplicar filtros no catálogo.  
-- **RF-06**: Gerenciar carrinho de compras.  
-- **RF-07**: Fazer pedido.  
-- **RF-08**: Confirmar pagamento via PIX.  
-- **RF-09**: Acompanhar pedidos (Lojista).  
-- **RF-10**: Cadastrar produtos (Lojista).  
-- **RF-11**: Visualizar histórico de compras.  
+RF-01: O sistema deve permitir o cadastro de usuários (clientes e lojistas).
+RF-02: O sistema deve permitir o login de usuários.
+RF-03: O sistema deve permitir a recuperação de senha quando o usuário esquecer sua credencial.
+RF-04: O sistema deve disponibilizar um catálogo de produtos para os clientes.
+RF-05: O sistema deve permitir aplicar filtros no catálogo (ex: categoria, preço, etc.).
+RF-06: O sistema deve permitir o gerenciamento do carrinho de compras (adicionar, remover, alterar quantidade).
+RF-07: O sistema deve permitir que o cliente faça um pedido a partir dos itens do carrinho.
+RF-08: O sistema deve permitir a confirmação do pagamento via PIX simulado.
+RF-09: O sistema deve permitir que o lojista acompanhe os pedidos realizados pelos clientes.
+RF-10: O sistema deve permitir que o lojista cadastre produtos.
+RF-11: O sistema deve disponibilizar ao cliente um histórico de compras.
