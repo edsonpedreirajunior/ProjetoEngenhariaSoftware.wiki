@@ -1,13 +1,13 @@
 
-#🛠️ Modelo de Processo de Software  
+# 🛠️ Modelo de Processo de Software  
 - Desenvolvimento Incremental  
 
-#💻 Tecnologias Utilizadas  
+# 💻 Tecnologias Utilizadas  
 - **Frontend:** Next.js (React)  
 - **Backend:** Python (FastAPI)  
 - **Banco de Dados:** PostgreSQL  
 
-#🚧 Restrições Técnicas  
+# 🚧 Restrições Técnicas  
 A plataforma deve usar a stack definida (Next.js, Python, PostgreSQL) e a comunicação entre frontend e backend deve ser via API REST.  
 
 ---
