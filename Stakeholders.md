@@ -1,5 +1,3 @@
-# 📌 Stakeholders
-
 ## Stakeholders Diretos
 - **Cliente** – acessa catálogo, gerencia carrinho, realiza pedidos e paga via PIX.  
 - **Lojista/Vendedor** – cadastra produtos, acompanha pedidos.  
