@@ -13,14 +13,4 @@ O objetivo é criar uma plataforma acessível e intuitiva que conecte pequenos l
 
 ---
 
-# 📑 Documentação do Projeto
-Acesse as seções abaixo para mais detalhes:
-
-- [Stakeholders](Stakeholders.md)  
-- [Requisitos Funcionais (RF)](Requisitos_Funcionais.md)  
-- [Requisitos Não Funcionais (RNF)](Requisitos_Nao_Funcionais.md)  
-- [Regras de Negócio (RN)](Regras_de_Negocio.md)  
-- [Diagrama de Casos de Uso](Diagrama_Casos_de_Uso.md)  
-- [Tabela de Rastreabilidade](Tabela_Rastreabilidade.md)  
-- [Casos de Uso](Casos_de_Uso.md)  
 
