@@ -1,0 +1,11 @@
+- **RF-01**: Cadastro de usuários (Cliente e Lojista).  
+- **RF-02**: Login de usuários.  
+- **RF-03**: Recuperação de senha.  
+- **RF-04**: Exibir catálogo de produtos.  
+- **RF-05**: Aplicar filtros no catálogo.  
+- **RF-06**: Gerenciar carrinho de compras.  
+- **RF-07**: Fazer pedido.  
+- **RF-08**: Confirmar pagamento via PIX.  
+- **RF-09**: Acompanhar pedidos (Lojista).  
+- **RF-10**: Cadastrar produtos (Lojista).  
+- **RF-11**: Visualizar histórico de compras.  
