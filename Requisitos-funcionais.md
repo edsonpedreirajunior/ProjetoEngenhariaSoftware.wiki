@@ -1,3 +1,5 @@
+### Requisitos Funcionais – RF 
+
 - **RF-01:** O sistema deve permitir o **cadastro de usuários** (clientes e lojistas).  
 - **RF-02:** O sistema deve permitir o **login de usuários**.  
 - **RF-03:** O sistema deve permitir a **recuperação de senha** quando o usuário esquecer sua credencial.  
