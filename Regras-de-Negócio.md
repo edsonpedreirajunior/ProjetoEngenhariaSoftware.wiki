@@ -8,3 +8,6 @@
 - **RN5:** Todos os produtos devem passar por curadoria básica antes da publicação.  
 
 ---
+
+### Diagrama
+<img width="593" height="806" alt="image" src="https://github.com/user-attachments/assets/b16b054d-57ff-4faf-9771-17e8b3f1c7b8" />
